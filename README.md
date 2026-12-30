@@ -4,7 +4,7 @@
 
 - Sinh viên thực hiện: Nguyễn Trương Minh Cang – MSSV 110123005 – Lớp DA23TTA
 - Giảng viên hướng dẫn: ThS. Phan Thị Phương Nam
-- Liên hệ: [email liên lạc] – [số điện thoại]
+- Liên hệ: email liên lạc: ptpnam@tvu.edu.vn.
 
 ## Tóm tắt
 Khảo sát nhu cầu sử dụng công cụ AI (ChatGPT, Gemini,…) của sinh viên Đại học Trà Vinh và phân tích mối quan hệ với hiệu suất học tập. Thu 210 phiếu, 203 phiếu hợp lệ. Phân tích gồm Cronbach's alpha, EFA và hồi quy bội trên Python.
